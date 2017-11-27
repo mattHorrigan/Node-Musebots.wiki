@@ -6,7 +6,7 @@ Node Musebots provides a cross-platform solution with relatively few dependencie
 
 **Node Musebots** has two components:
 1. a network facilitation program called `MusebotNetworkManager.js` that manages port assignments (available here packaged with its dependencies as `MusebotsConductorNode.zip`; and
-2. a template that you drop into your programs which communicates with the network facilitation program (available here packaged with its dependencies as `MusebotCommunicatorModule.zip`.  The template can be implemented in various languages as long as it meets a certain specification.  The template I have provided to begin with is in Max/MSP, at the file `template.maxpat`.
+2. a template that you drop into your programs which communicates with the network facilitation program (available here packaged with its dependencies as `MusebotCommunicatorModule.zip`.  The template can be implemented in various languages as long as it meets a certain specification.  The template I have provided to begin with is in Max/MSP, at the file `template.maxpat`.  **This template also works the same way in Max for Live devices as it does in regular Max/MSP.**
 
 If you are running on Mac OS, the `run.command` file will work to start up `MusebotNetworkManager.js`.  If you are using a different operating system, you will need to start `node` and get it running the `MusebotNetworkManager.js` file however you usually do in your environment.
 
