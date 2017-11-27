@@ -1,3 +1,11 @@
 Hello!  You are probably interested in the Node Musebots because you want a way of connecting multiple different music-making applications over UDP so they can communicate with each other in performance.
 
-Node Musebots provides a cross-platform solution with few dependencies.
+Node Musebots provides a cross-platform solution with relatively few dependencies.  It requires [**Node.js**](https://nodejs.org/en/) so install that to begin with.
+
+Node Musebots has two components:
+1. a network facilitation program called `MusebotNetworkManager.js` that manages port assignments; and
+2. a template that you drop into your programs which communicates with the network facilitation program.  The template can be implemented in various languages as long as it meets a certain specification, but the one I have provided to begin with is in Max/MSP, at the file `template.maxpat`.
+
+If you are running on Mac OS, the `run.command` file will work to start up `MusebotNetworkManager.js`.  If you are using a different operating system, you will need to start `node` and get it running the `MusebotNetworkManager.js` file however you usually do in your environment.
+
+Once that happens, any program that includes `template.maxpat` - I call these programs **Musebots** - will find node at TCP port `8888` and request a port assignment to listen to.  Musebots can then broadcast messages to all other active musebots.  `MusebotNetworkManager.js` insures that any two Musebots don't try to bind to the same port.  When a musebot shuts down, `MusebotNetworkManager.js` makes its port available to others.
