@@ -1,6 +1,6 @@
 Hello!  You are probably interested in the Node Musebots because you want a way of connecting multiple different music-making applications over UDP so they can communicate with each other in performance.
 
-Node Musebots provides a cross-platform solution with relatively few dependencies.  It requires [**Node.js**](https://nodejs.org/en/), so install that to begin with.
+Node Musebots provides a cross-platform solution with relatively few dependencies.  It requires [**Node.js**](https://nodejs.org/en/), so install that to begin with.  Ideationally, Node Musebots stem from the [Musebot Framework](https://github.com/musebots/Musebots), originally designed to facilitate musical metacreation.
 
 Node Musebots has two components:
 1. a network facilitation program called `MusebotNetworkManager.js` that manages port assignments; and
