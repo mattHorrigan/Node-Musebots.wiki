@@ -1,8 +1,10 @@
-Hello!  You are probably interested in the Node Musebots because you want a way of connecting multiple different music-making applications over UDP so they can communicate with each other in performance.
+Hello!
+
+You are probably interested in the Node Musebots because you want a way of connecting multiple different music-making applications over UDP so they can communicate with each other in performance.
 
 Node Musebots provides a cross-platform solution with relatively few dependencies.  It requires [**Node.js**](https://nodejs.org/en/), so install that to begin with.  Ideationally, Node Musebots stem from the [Musebot Framework](https://github.com/musebots/Musebots), originally designed to facilitate musical metacreation.  However, we can apply the networking ideas behind the musebot framework to many inter-computer improvisation and live-creation situations.
 
-Node Musebots has two components:
+**Node Musebots** has two components:
 1. a network facilitation program called `MusebotNetworkManager.js` that manages port assignments; and
 2. a template that you drop into your programs which communicates with the network facilitation program.  The template can be implemented in various languages as long as it meets a certain specification.  The template I have provided to begin with is in Max/MSP, at the file `template.maxpat`.
 
